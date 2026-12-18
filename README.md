@@ -11,6 +11,7 @@ A responsive static portfolio for an engineering student offering websites, ecom
 - `index.html` contains the portfolio content and project cards.
 - `style.css` contains the responsive portfolio design.
 - `script.js` handles concept dialogs and the mobile menu.
+- `knot.js` renders the slowly rotating 3D hero illustration. It uses the included image as a fallback and respects reduced motion preferences.
 - `assets/` contains the original illustrations and the portfolio mark.
 - `projects/labloop/` contains the standalone LabLoop demo and its styles and script.
 - `tools/render_hero.py` can regenerate the hero artwork. It requires Python, NumPy and Pillow. The published site uses the included image and needs no build step.

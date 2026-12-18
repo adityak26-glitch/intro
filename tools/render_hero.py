@@ -61,5 +61,8 @@ im = Image.new('RGBA', size)
 d = ImageDraw.Draw(im)
 for _, points, col in sorted(faces, key=lambda f:f[0]):
     d.polygon(points, fill=col+(255,), outline=col+(255,))
-im.save(out/'knot.png', optimize=True)
+alpha = im.getchannel('A')
+light = Image.blend(im.convert('RGB'), Image.new('RGB', size, (224, 211, 255)), .20)
+light.putalpha(alpha)
+light.save(out/'knot.png', optimize=True)
 

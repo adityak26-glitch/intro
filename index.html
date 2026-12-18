@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101016">
+  <meta name="theme-color" content="#f7f5ff">
   <meta name="description" content="Aditya Kaushal is an engineering student creating websites, ecommerce experiences and AI assisted advertising concepts for startups.">
   <title>Aditya Kaushal — Digital Portfolio</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="knot.js" defer></script>
 </head>
 <body>
   <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -46,13 +47,15 @@
             <a class="button secondary" href="#contact">Contact me</a>
           </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-halo"></div>
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-art">
+          <div class="art-halo" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
           <img src="assets/knot.png" alt="" width="1200" height="1040">
-          <span class="art-label art-top">FIG. 01 <i></i> DIGITAL FORM</span>
-          <span class="art-label art-bottom">AK / STUDIO</span>
-          <span class="art-cross">+</span>
+          <canvas id="knot-canvas" aria-hidden="true"></canvas>
+          <span class="art-label art-top" aria-hidden="true">FIG. 01 <i></i> DIGITAL FORM</span>
+          <span class="art-label art-bottom" aria-hidden="true">AK / STUDIO</span>
+          <span class="art-cross" aria-hidden="true">+</span>
+          <button class="motion-toggle" type="button" hidden>Pause motion</button>
         </div>
       </div>
     </section>
