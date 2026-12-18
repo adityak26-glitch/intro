@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c4e8b5"/><stop offset="1" stop-color="#6eb597"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="450" fill="url(#bg)"/>
+<path d="M0 370L720 310V450H0Z" fill="#3b8c73" opacity=".2"/>
+<ellipse cx="362" cy="401" rx="286" ry="22" fill="#1b674e" opacity=".3" filter="url(#shadow)"/>
+<rect x="53" y="33" width="614" height="378" rx="16" fill="#f5f8f1" stroke="#a2cdb4" stroke-width="2"/>
+<path d="M69 33H651Q667 33 667 49V88H53V49Q53 33 69 33Z" fill="#123c35"/>
+<rect x="72" y="45" width="31" height="31" rx="8" fill="#b9e898"/>
+<text x="87" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#123c35">L</text>
+<text x="112" y="66" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f1f8ec">LabLoop</text>
+<text x="78" y="124" font-family="monospace" font-size="11" letter-spacing="2" fill="#26735d">INTERACTIVE DEMO</text>
+<text x="76" y="161" font-family="Arial,sans-serif" font-weight="bold" font-size="32" fill="#18362f">Equipment handoffs</text>
+<g fill="#fff" stroke="#d3dfd8">
+ <rect x="77" y="181" width="180" height="66" rx="10"/><rect x="270" y="181" width="180" height="66" rx="10"/><rect x="463" y="181" width="180" height="66" rx="10"/>
+ <rect x="77" y="270" width="273" height="114" rx="10"/><rect x="363" y="270" width="280" height="114" rx="10"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526b63"><text x="91" y="205">Available</text><text x="284" y="205">Checked out</text><text x="477" y="205">Overdue</text></g>
+<g font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#18362f"><text x="91" y="235">2</text><text x="284" y="235">2</text><text x="477" y="235" fill="#a44927">1</text></g>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#18362f"><text x="92" y="299">Digital oscilloscope</text><text x="378" y="299">Bench power supply</text></g>
+<rect x="92" y="310" width="79" height="22" rx="11" fill="#e2f1e4"/><rect x="378" y="310" width="70" height="22" rx="11" fill="#fae8dc"/>
+<g font-family="Arial,sans-serif" font-size="11" fill="#226244"><text x="102" y="325">Available</text><text x="388" y="325" fill="#98421c">Overdue</text></g>
+<rect x="92" y="344" width="86" height="24" rx="6" fill="#196653"/><text x="135" y="360" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="white">Check out</text>
+<path d="M378 346H557M378 357H510" stroke="#ccdcd2" stroke-width="4" stroke-linecap="round"/>
+</svg>

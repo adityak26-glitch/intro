@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c35">
+  <meta name="description" content="LabLoop is a browser based shared equipment handoff tracker demo.">
+  <title>LabLoop — Equipment Handoffs</title>
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="labloop.css">
+  <script src="labloop.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-shell header-inner">
+      <a class="app-brand" href="../../index.html#work"><span class="app-mark" aria-hidden="true">L</span><span>LabLoop <small>by Aditya</small></span></a>
+      <a class="back-link" href="../../index.html#work">← Portfolio</a>
+    </div>
+  </header>
+  <main class="app-shell">
+    <section class="intro">
+      <div class="overline"><span class="dot"></span> INTERACTIVE DEMO</div>
+      <h1>Equipment handoffs</h1>
+      <p>Track shared lab equipment, return dates and condition notes in one place.</p>
+    </section>
+    <div class="notice" id="storage-notice">Demo data is stored in this browser on this device. Start with the sample equipment or add your own.</div>
+    <section class="stats" aria-label="Equipment summary">
+      <div class="stat"><span>Available</span><strong id="count-available">0</strong></div>
+      <div class="stat"><span>Checked out</span><strong id="count-out">0</strong></div>
+      <div class="stat"><span>Overdue</span><strong id="count-overdue">0</strong></div>
+    </section>
+    <section class="inventory" aria-labelledby="inventory-title">
+      <div class="section-head"><div><div class="overline">INVENTORY</div><h2 id="inventory-title">Equipment</h2></div>
+        <button class="action" id="add-item">+ Add equipment</button></div>
+      <div class="filters">
+        <label class="search-label" for="search">Search equipment</label>
+        <input id="search" type="search" placeholder="Search by name or category">
+        <label class="search-label" for="filter">Status</label>
+        <select id="filter"><option value="all">All statuses</option><option value="available">Available</option><option value="out">Checked out</option><option value="overdue">Overdue</option></select>
+      </div>
+      <div id="items" class="items" aria-live="polite"></div>
+    </section>
+    <section class="history" aria-labelledby="history-title">
+      <div class="overline">RECORD</div><h2 id="history-title">Recent handoffs</h2>
+      <div id="history-list"></div>
+    </section>
+  </main>
+  <dialog id="form-dialog" aria-labelledby="form-title">
+    <form id="entry-form">
+      <div class="dialog-head"><h2 id="form-title"></h2><button type="button" id="close-dialog" aria-label="Close dialog">×</button></div>
+      <div id="form-fields"></div>
+      <p id="form-error" class="error" role="alert"></p>
+      <div class="form-actions"><button type="button" class="quiet" id="cancel">Cancel</button><button class="action" id="save-entry" type="submit">Save</button></div>
+    </form>
+  </dialog>
+  <footer class="app-shell app-footer">LabLoop · Portfolio concept by Aditya Kaushal</footer>
+</body>
+</html>

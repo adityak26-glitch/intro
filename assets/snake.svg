@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#153b30"/><stop offset="1" stop-color="#071711"/></radialGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#8af7b5" stroke-opacity=".12"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="720" height="450" fill="url(#bg)"/>
+<rect x="72" y="32" width="576" height="386" rx="15" fill="#0c2119" stroke="#3e6953"/>
+<rect x="91" y="87" width="538" height="310" rx="5" fill="url(#grid)"/>
+<text x="99" y="67" fill="#b6f7c4" font-family="monospace" font-weight="bold" font-size="19" letter-spacing="2">SNAKE CHARMERS</text>
+<circle cx="600" cy="59" r="5" fill="#8ff9a1"/>
+<path d="M204 315H336V205H446V271H512" fill="none" stroke="#78ff9a" stroke-width="28" stroke-linejoin="round" filter="url(#glow)" opacity=".7"/>
+<path d="M204 315H336V205H446V271H512" fill="none" stroke="#79e991" stroke-width="19" stroke-dasharray="17 3"/>
+<rect x="503" y="260" width="27" height="22" rx="5" fill="#baffb5"/><circle cx="521" cy="266" r="2" fill="#173a25"/>
+<circle cx="248" cy="161" r="13" fill="#ff795e" opacity=".5" filter="url(#glow)"/><circle cx="248" cy="161" r="7" fill="#ff876c"/>
+</svg>

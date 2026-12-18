@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9e5dc"/><stop offset="1" stop-color="#b8b4aa"/></linearGradient>
+ <linearGradient id="shoe" x2=".8" y2="1"><stop stop-color="#fffdf1"/><stop offset=".5" stop-color="#dad3ba"/><stop offset="1" stop-color="#8c846e"/></linearGradient>
+ <linearGradient id="sole" x2="0" y2="1"><stop stop-color="#fff9dc"/><stop offset="1" stop-color="#b2a78c"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="720" height="450" fill="url(#bg)"/>
+<circle cx="490" cy="215" r="163" fill="#d4cfbf"/>
+<path d="M0 353L720 290V450H0Z" fill="#a9a598" opacity=".35"/>
+<text x="42" y="52" font-family="Arial,sans-serif" font-weight="bold" font-size="22" letter-spacing="3" fill="#282923">FORMA</text>
+<text x="44" y="155" font-family="Georgia,serif" font-size="42" fill="#34342c">Everyday</text>
+<text x="44" y="198" font-family="Georgia,serif" font-style="italic" font-size="44" fill="#34342c">motion.</text>
+<ellipse cx="437" cy="353" rx="221" ry="22" fill="#534f40" opacity=".32" filter="url(#shadow)"/>
+<g transform="translate(80 10) rotate(-8 380 245)">
+ <path d="M170 272Q183 239 207 201L231 149Q243 141 264 159L300 185Q322 197 345 170L369 145Q381 141 395 160L434 213Q477 239 536 253Q568 261 577 285L574 303Q516 315 401 307L213 300Q174 296 170 272Z" fill="url(#shoe)" stroke="#8e856d" stroke-width="2"/>
+ <path d="M170 272Q245 290 385 288Q485 301 577 285L581 303Q577 320 549 323L218 316Q172 313 166 296Z" fill="url(#sole)" stroke="#a49a80" stroke-width="2"/>
+ <path d="M224 166Q239 199 296 208L320 198Q265 211 231 149Z" fill="#8e896f"/>
+ <path d="M263 239Q321 221 379 195L414 225Q343 260 283 269Z" fill="#b4ab8f" stroke="#9d947b"/>
+ <path d="M282 236L354 206M293 245L367 213M308 250L382 220" stroke="#f8f1d7" stroke-width="7" stroke-linecap="round"/>
+ <path d="M413 223Q436 247 441 280M475 247Q458 258 456 282M198 224Q218 246 225 282" fill="none" stroke="#9d947b" stroke-width="3"/>
+</g>
+</svg>
