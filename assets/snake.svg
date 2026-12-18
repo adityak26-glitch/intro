@@ -1,16 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
 <defs>
- <radialGradient id="bg"><stop stop-color="#153b30"/><stop offset="1" stop-color="#071711"/></radialGradient>
- <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#8af7b5" stroke-opacity=".12"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14312f"/><stop offset="1" stop-color="#071b22"/></linearGradient>
+ <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#21463f"/><stop offset="1" stop-color="#112a2d"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7bd9bd" stroke-opacity=".12"/></pattern>
+ <g id="rack">
+  <path d="M0 22 68 0 104 18 36 40Z" fill="#528d7e" stroke="#86c3a9" stroke-width="1.5"/>
+  <path d="M0 22 36 40V159L0 140Z" fill="#1d5c53" stroke="#67b299" stroke-width="2"/>
+  <path d="M36 40 104 18V137L36 159Z" fill="#173d3d" stroke="#67b299" stroke-width="2"/>
+  <g stroke="#67b299" stroke-width="2" fill="none">
+   <path d="M0 59 36 77 104 55M0 99 36 117 104 95M69 29V148"/>
+   <path d="M12 28V146M25 35V152"/>
+  </g>
+  <g fill="#d29a59" stroke="#f0c17d" stroke-width="1">
+   <path d="M41 46 61 40 72 46 52 53Z"/><path d="M41 46 52 53V67L41 61Z" fill="#9b683c"/><path d="M52 53 72 46V60L52 67Z" fill="#b27d46"/>
+   <path d="M75 34 92 29 101 35 84 41Z"/><path d="M75 34 84 41V53L75 48Z" fill="#9b683c"/><path d="M84 41 101 35V47L84 53Z" fill="#b27d46"/>
+   <path d="M43 87 61 81 72 87 54 94Z"/><path d="M43 87 54 94V108L43 102Z" fill="#9b683c"/><path d="M54 94 72 87V101L54 108Z" fill="#b27d46"/>
+   <path d="M74 116 91 110 101 116 84 122Z"/><path d="M74 116 84 122V135L74 130Z" fill="#9b683c"/><path d="M84 122 101 116V129L84 135Z" fill="#b27d46"/>
+  </g>
+ </g>
 </defs>
 <rect width="720" height="450" fill="url(#bg)"/>
-<rect x="72" y="32" width="576" height="386" rx="15" fill="#0c2119" stroke="#3e6953"/>
-<rect x="91" y="87" width="538" height="310" rx="5" fill="url(#grid)"/>
-<text x="99" y="67" fill="#b6f7c4" font-family="monospace" font-weight="bold" font-size="19" letter-spacing="2">SNAKE CHARMERS</text>
-<circle cx="600" cy="59" r="5" fill="#8ff9a1"/>
-<path d="M204 315H336V205H446V271H512" fill="none" stroke="#78ff9a" stroke-width="28" stroke-linejoin="round" filter="url(#glow)" opacity=".7"/>
-<path d="M204 315H336V205H446V271H512" fill="none" stroke="#79e991" stroke-width="19" stroke-dasharray="17 3"/>
-<rect x="503" y="260" width="27" height="22" rx="5" fill="#baffb5"/><circle cx="521" cy="266" r="2" fill="#173a25"/>
-<circle cx="248" cy="161" r="13" fill="#ff795e" opacity=".5" filter="url(#glow)"/><circle cx="248" cy="161" r="7" fill="#ff876c"/>
+<rect width="720" height="450" fill="url(#grid)"/>
+<rect x="45" y="27" width="630" height="396" rx="15" fill="#102a2b" stroke="#356557" stroke-width="2"/>
+<path d="M60 27H660Q675 27 675 42V74H45V42Q45 27 60 27Z" fill="#173b35"/>
+<circle cx="68" cy="50" r="9" fill="#8cdeb0"/>
+<text x="86" y="56" fill="#c4f2d5" font-family="Arial,sans-serif" font-size="18" font-weight="bold" letter-spacing="2">SNAKECHARMERS</text>
+<text x="651" y="55" text-anchor="end" fill="#83bba5" font-family="monospace" font-size="11">WAREHOUSE INTELLIGENCE</text>
+<text x="68" y="105" fill="#9ad9b8" font-family="monospace" font-size="11" letter-spacing="2">SLOTTING VIEW</text>
+<path d="M68 288 340 110 648 259 373 406Z" fill="url(#floor)" stroke="#477d68" stroke-width="2"/>
+<g stroke="#6aab8b" stroke-opacity=".25" fill="none">
+ <path d="M106 310 379 130M150 331 423 151M196 354 469 172M241 376 514 194M287 397 561 215"/>
+ <path d="M119 254 426 401M170 221 477 373M220 187 528 346M270 154 578 318"/>
+</g>
+<use href="#rack" transform="translate(231 112) scale(.88)"/>
+<use href="#rack" transform="translate(343 143) scale(.88)"/>
+<use href="#rack" transform="translate(143 182) scale(.88)"/>
+<use href="#rack" transform="translate(455 174) scale(.88)"/>
+<path d="M111 289 180 323 286 254 351 286 422 240 512 283 579 239" fill="none" stroke="#97efb4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<circle cx="111" cy="289" r="7" fill="#b6f8c8"/><circle cx="579" cy="239" r="7" fill="#b6f8c8"/>
+<rect x="67" y="380" width="127" height="25" rx="12" fill="#244f40"/><text x="81" y="397" fill="#b9efcb" font-family="monospace" font-size="11">DEMAND</text>
+<rect x="202" y="380" width="127" height="25" rx="12" fill="#244f40"/><text x="216" y="397" fill="#b9efcb" font-family="monospace" font-size="11">AFFINITY</text>
+<rect x="337" y="380" width="127" height="25" rx="12" fill="#244f40"/><text x="351" y="397" fill="#b9efcb" font-family="monospace" font-size="11">SLOTTING</text>
+<rect x="472" y="380" width="166" height="25" rx="12" fill="#244f40"/><text x="486" y="397" fill="#b9efcb" font-family="monospace" font-size="11">PICK ROUTES</text>
 </svg>

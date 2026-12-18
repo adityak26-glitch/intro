@@ -4,7 +4,7 @@ A responsive static portfolio for an engineering student offering websites, ecom
 
 **Live site:** [Portfolio](https://adityak26-glitch.github.io/intro/)  
 **Interactive project:** [LabLoop](https://adityak26-glitch.github.io/intro/projects/labloop/)  
-**Featured external project:** [Snake Charmers](https://snakecharmers.vercel.app/)
+**Featured external project:** [SnakeCharmers](https://snakecharmers.vercel.app/), a warehouse optimization dashboard.
 
 ## Files
 
